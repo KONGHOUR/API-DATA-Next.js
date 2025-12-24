@@ -1,4 +1,4 @@
-import PostCard from "@/components/PostCard";
+import PostCard from "@/app/components/PostCard";
 import { PostResponse } from "@/lib/post";
 
 async function fetchPostData(id: string): Promise<PostResponse> {
